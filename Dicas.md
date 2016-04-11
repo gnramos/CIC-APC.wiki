@@ -19,11 +19,15 @@ Programação
 -----------
 
 * [C] [O Guia do Tio Jedi para a Programação em C!][TioJedi] (Bruno F. Lourenço 20??/?)
-* [C] [Scanf() & printf(): COMO UTILIZAR][scanf] (Emanuel P. Barroso Neto 2012/1)
+* [C] [Scanf() & printf(): COMO UTILIZAR][manualScanf] (Emanuel P. Barroso Neto 2012/1)
+* [C] [Manual de Interface de Programação em C nos ambientes Windows e OpenSUSE][manualInterface] (Emanuel P. Barroso Neto 2016/1)
+
+
 
 [codeblocks]: https://www.youtube.com/watch?v=6EDsJ_MNN7w
+[manualScanf]: https://github.com/gnramos/CIC-APC/blob/master/pdf/TutorialScanf.pdf
+[manualInterface]: pdf/TutorialCompilacaoWindows_OpenSUSE.pdf
 [opt]: http://pythontutor.com/
 [processing]: https://processing.org/download/?processingmark
-[scanf]: https://github.com/gnramos/CIC-APC/blob/master/pdf/TutorialScanf.pdf
 [TioJedi]: https://github.com/gnramos/CIC-APC/blob/master/pdf/TioJedi.pdf
 [tutorialgcc]: https://github.com/gnramos/CIC-APC/blob/master/pdf/tutorialgcc.pdf
