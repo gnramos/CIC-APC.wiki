@@ -25,9 +25,9 @@ Programação
 
 
 [codeblocks]: https://www.youtube.com/watch?v=6EDsJ_MNN7w
-[manualScanf]: https://github.com/gnramos/CIC-APC/blob/master/pdf/TutorialScanf.pdf
+[manualScanf]: pdf/TutorialScanf.pdf
 [manualInterface]: pdf/TutorialCompilacaoWindows_OpenSUSE.pdf
 [opt]: http://pythontutor.com/
 [processing]: https://processing.org/download/?processingmark
-[TioJedi]: https://github.com/gnramos/CIC-APC/blob/master/pdf/TioJedi.pdf
-[tutorialgcc]: https://github.com/gnramos/CIC-APC/blob/master/pdf/tutorialgcc.pdf
+[TioJedi]: pdf/TioJedi.pdf
+[tutorialgcc]: pdf/tutorialgcc.pdf
