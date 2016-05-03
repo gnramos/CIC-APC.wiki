@@ -22,6 +22,21 @@ Programação
 * [C] [Scanf() & printf(): COMO UTILIZAR][manualScanf] (Emanuel P. Barroso Neto 2012/1)
 * [C] [Manual de Interface de Programação em C nos ambientes Windows e OpenSUSE][manualInterface] (Emanuel P. Barroso Neto 2016/1)
 
+Outros
+------
+
+* [vida][]() (Brandon Dias 201?/?)
+
+> Não deixem pra última hora.
+>
+>> "Por quê?"
+>
+> Porque não vai dar tempo.
+>> "Não?"
+>
+> Não.
+
+
 
 
 [codeblocks]: https://www.youtube.com/watch?v=6EDsJ_MNN7w
