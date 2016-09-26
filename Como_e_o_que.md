@@ -1,4 +1,33 @@
 Eu sei como programar, mas não sei o que programar
 ==================================================
 
+
+
+Há algum tempo observo um comportamento recorrente em desenvolvedores iniciantes. Eles dedicam tempo à aprender uma ou duas linguagens de programação que os faça sentir confortável fazendo exercícios de programação,
+mas eles não sabem aplicar o que aprenderam. E isso chega a mim em frases similares ao título. As respostas são
+tipicamente "Faça desafios de programação", "Contribua a algum projeto de código aberto" ou "Faça um jogo".  
+
+Fazer desafios de programação é uma boa prática mental, mas eles ajudam pouco a respeito de aprender a criar um novo programa. Contribuir a um projeto de código aberto é uma boa. Você deve aprender sobre como um projeto de verdade é estruturado e aumentar sua prática com a linguagem, mas não vai aprender sobre todo o processo de desenvolvimento do projeto. Além disso, alguns projetos podem ser muito complexos e ser muito desafiadores para um iniciante. Fazer um jogo também é uma boa, jogos são divertidos!	Eu comecei a programar jogos em QBASIC. Porém o mesmo dilema surge: "Quero fazer um jogo, mas não sei o que fazer".  
+
+Na minha experiência ensinando música e programação, notei que os alunos de música tem o mesmo problema. "Conheço bem as cordas, minhas mãos já são hábeis o suficiente, mas não sei como escrever uma música". No caso da música, é mais fácil responder, há um método de aprender a criar. Tipicamente, músicos não simplesmente começam a escrever música do zero. Mesmo assim, alguns músicos nunca progridem na habilidade de compor, e passam a vida inteira tocando música de outras pessoas. Porém, no mundo da programação, a atitude difere um pouco.   
+
+Na comunidade de software, a atitude comum é "Não reinvente a roda". As pessoas se surpreendem bastante se você reescreve uma biblioteca quando uma conhecida e estável já existe. É de fato uma regra válida, mas iniciantes não deveriam descartar essa possibilidade. Quando o objetivo é aprender ou praticar, é totalmente válido reinventar a roda. É uma parte importante do aprendizado. Por exemplo: escreva sua versão dos comandos ls, mv, wget ou cowsay. Se os jogos te atraem, faça réplicas de Pong, Tetris ou Space Invaders. Não é necessário que eles sejam idênticos, tenham todas as características dos originais, mas é importante que você tenha uma meta, e faça acontecer do zero.
+
+Não tenha na cabeça que você precisa ter a melhor ideia de todas pra fazer isso também. Observei o mesmo vindo dos músicos, tentando criar uma obra-prima na primeira tentativa colocando todo seu esforço em uma música e se esquecendo que vai escrever VÁRIAS músicas ao longo do tempo, não apenas uma. A primeira música que você escrever provavelmente vai ser ruim e você vai jogá-la fora. E não há problema nisso. Não tente escrever a mais épica música de 10 minutos de duração que deixa todos de queixo caído na sua primeira tentativa. Você precisa aprender o processo de composição, pela sua própria experiência, dedicar horas toda semana praticando. Você vai escrever programas ruins antes de escrever programas bons. Supere isso e será capaz de se adaptar à diferentes tipos de problema.  
+
+Há uma razão pela qual dizemos às pessoas para começarem com um "Olá, mundo!". Nesse ponto da jornada, completar isso significa que você aprendeu uma série de passos. Você compreende como compilar, como executar, como chamar uma função e passar a ela parâmetros. Escrever um programa que já existe também é um grande marco. Quase tão importante quanto o "Olá, mundo!", apenas em um diferente estágio da jornada. Nesse ponto, você superou uma série de desafios: Você teve que pensar por onde começar, planejar, organizar, lidar com os bugs, dar um toque pessoal, e juntar tudo isso em algo utilizável. Até mesmo copiando um programa simples, você está entendendo todo o processo.  
+
+Contudo, você pode estar pensando: "Como clonar programas existentes vão me ajudar a ter novas ideias?". Bem, como música, requer criatividade, como tocar música escrita por outras pessoas te ajuda a compor as suas próprias? Você tem que entender como as outras pessoas fazem isso antes. Tem que entender como estruturam coisas e que padrões eles seguem. Depois que você fizer isso vezes o suficiente, tudo fica mais claro e você terá conhecimento acumulado o suficiente para dar seus próprios passos. Você pega vários pedacinhos que aprendeu em diferentes lugares e reusa os padrões que aprendeu.
+
+Você pode distorcer os padrões, combiná-los, ou quebrá-los completamente. É como dizem:  "Você precisa saber as regras antes de quebrá-las". Em programação, temos padroes comuns como MVC(Model View Control). É um padrão estável e aceito para escrever software. Na música, temos progressões comuns também. Por exemplo I-V-vi-Iv. Evidentemente não é o único, mas é bom de se saber.   
+
+Em resumo, é uma combinação de experiência e criatividade. Criatividade é um aspecto que as pessoas geralmente negligenciam, mas é crucial. Você já notou quantos programadores também são músicos? Música envolve muita análise técnica, de estrutura, de padrões, apesar disso, as pessoas consideram música empenho puramente criativo. Já a programação, é vista como estritamente técnica, enquanto é, em sua maior parte, criativa. Você pode nutrir sua criatividade replicando programas. Fazendo isso, você vai perceber que terá idéias para 
+icar o programa ou até mesmo adicionar uma funcionalidade. Isso também pode te dar ideias para projetos totalmente diferentes. A criatividade vem com o tempo, mas você precisa aprender a tocar música dos outros primeiro.
+
+Com o tempo, você verá como pode aplicar programação a quase tudo. Pode automatizar tarefas e resolver problemas práticos. Você não terá problemas em ter uma lista enorme de afazeres mas não vai ter tempo de completá-la. Você também será capaz de resolver problemas na correria. Existe uma planilha do Excel com 100 tabelas que precisam ser reformatadas, separadas em diferentes arquivos, e convertidas para csv? É pra já. Não se atenha a tentar inventar a melhor das coisas. Escreva programas que você vai usar. As idéias para outros projetos vão vir com o tempo.
+
+Quantos de vocês já estiveram na situação aonde você pensa: "Eu não sei o que programar"? Como você lidou com isso? Que conselhos você daria a outros na mesma situação? 
+
+Texto original
+--------------
 http://www.devdungeon.com/content/i-know-how-program-i-dont-know-what-program
