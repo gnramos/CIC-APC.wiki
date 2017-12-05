@@ -21,6 +21,7 @@ Programação
 * [C] [O Guia do Tio Jedi para a Programação em C!][BrunoLourenco_ProgramacaoC] ([Bruno F. Lourenço](https://sites.google.com/site/brunofigueiralourenco/))
 * [C] [Scanf() & printf(): COMO UTILIZAR][EmanuelBarroso_TutorialScanf] (Emanuel P. Barroso Neto 2012/1)
 * [C] [Manual de Interface de Programação em C nos ambientes Windows e OpenSUSE][EmanuelBarroso_Compilacao] (Emanuel P. Barroso Neto 2016/1)
+* [Python] [Programação​ ​ em​ ​ Python][MatheusPortela] ([Matheus V. Portela](https://github.com/matheusportela) - 2017/2)
 
 Outros
 ------
@@ -44,5 +45,6 @@ Outros
 [EmanuelBarroso_Compilacao]: pdf/EmanuelBarroso_Compilacao.pdf
 [EmanuelBarroso_TutorialScanf]: pdf/EmanuelBarroso_TutorialScanf.pdf
 [GabrielTaumaturgo_gcc]: pdf/tutorialgcc.pdf
+[MatheusPortela]: pdf/MatheusPortela_ProgramacaoPython.pdf
 [opt]: http://pythontutor.com/
 [processing]: https://processing.org/download/?processingmark
