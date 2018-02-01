@@ -37,7 +37,7 @@ Outros
 >
 > Não.
 
-* [problemas na universidade][]() (Guilherme N. Ramos)
+* [problemas na universidade][]() ([Guilherme N. Ramos](http://cic.unb.br/~gnramos))
 
 > Não deixem para procurar ajuda na última hora.
 >
