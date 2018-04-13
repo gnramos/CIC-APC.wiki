@@ -54,7 +54,7 @@ Outros
 [codeblocks]: https://www.youtube.com/watch?v=6EDsJ_MNN7w
 [EmanuelBarroso_Compilacao]: pdf/EmanuelBarroso_Compilacao.pdf
 [EmanuelBarroso_TutorialScanf]: pdf/EmanuelBarroso_TutorialScanf.pdf
-[GabrielTaumaturgo_gcc]: pdf/tutorialgcc.pdf
+[GabrielTaumaturgo_gcc]: pdf/GabrielTaumaturgo_gcc.pdf
 [MatheusPortela]: pdf/MatheusPortela_ProgramacaoPython.pdf
 [opt]: http://pythontutor.com/
 [processing]: https://processing.org/download/?processingmark
