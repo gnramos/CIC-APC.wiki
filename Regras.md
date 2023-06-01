@@ -3,9 +3,9 @@ Algumas regras que os jovens não aprenderão na escola
 
 O texto original [Some rules kids won't learn in school](http://www.ime.usp.br/~rbrito/teaching/mack/loo/interessante.html) é do livro "[Dumbing down our kids](http://us.macmillan.com/books/9780312148232)" de Charles J. Sykes (e [não do Bill Gates](http://bit.ly/193giBh)), e direcionado a adolescentes. O texto a seguir é uma tradução livre (e, até o momento, incompleta), vale a pena ler o original.
 
-1. A vida não é justa. Aceite este fato. 
+1. A vida não é justa. Aceite este fato.
 2. O mundo não se interessa por sua autoestima tanto quanto a sua escola, espera-se que você faça algo útil (para os outros) antes que se sinta bem consigo mesmo. Quando um ego inflado se depara com esta realidade, geralmente há a reclamação que "não é justo!" (vide 1).
-3. Ao sair da escola, seu salário inicial não vai ser o teto. Vcoê não vai ser o vice-presidente da empresa e ter seu próprio carro/motorista. Talvez você até tenha de usar um uniforme.
+3. Ao sair da escola, seu salário inicial não vai ser o teto. Você não vai ser o vice-presidente da empresa e ter seu próprio carro/motorista. Talvez você até tenha de usar um uniforme.
 4. Se acha que seu professor é rígido, espere ter um chefe. Os resultados dele dependem dos seus, se fizer algo errado ele não vai lhe perguntar como se sente a respeito.
 5. Ser um carimbador não é um absurdo. Nem receber salário mínimo. É uma oportunidade, e bem melhor que ficar a toa reclamando que não há o que fazer.
 6. Não é culpa dos seus pais. Se "é a minha vida!" e "eu faço o que eu quero!", então também é seu erro e sua responsabilidade.
