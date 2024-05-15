@@ -18,7 +18,7 @@ Ferramentas
 Programação
 -----------
 
-* [C] [O Guia do Tio Jedi para a Programação em C!][BrunoLourenco_ProgramacaoC] ([Bruno F. Lourenço](https://sites.google.com/site/brunofigueiralourenco/))
+* [C] [O Guia do Tio Jedi para a Programação em C!][BrunoLourenco_ProgramacaoC] ([Bruno F. Lourenço](https://bflourenco.github.io/))
 * [C] [Scanf() & printf(): COMO UTILIZAR][EmanuelBarroso_TutorialScanf] ([Emanuel P. Barroso Neto](http://lattes.cnpq.br/5122949666652825) 2012/1)
 * [C] [Manual de Interface de Programação em C nos ambientes Windows e OpenSUSE][EmanuelBarroso_Compilacao] (Emanuel P. Barroso Neto 2016/1)
 * [Python] [Programação​ ​ em​ ​ Python][MatheusPortela] ([Matheus V. Portela](https://github.com/matheusportela) - 2017/2)
